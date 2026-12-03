@@ -6,8 +6,7 @@ machining — reference implementation.
 Reference implementation accompanying:
 
 > K. Terada, A. Beaucamp, *Enhanced Nagata patches and their application
-> to simulation of surface machining*,
-> submitted to Computer Methods in Applied Mechanics and Engineering.
+> to simulation of surface machining*, to be published.
 
 The Nagata patch (T. Nagata, *Comput. Aided Geom. Des.* 22 (2005)
 327–347) interpolates a surface mesh by local quadratic patches built
