@@ -105,12 +105,8 @@ nagatapatch/
 
 ## Notes on fidelity
 
-The library reproduces the computations of K. Terada's graduation
-thesis (Keio University, 2025) and extends them; the original research
-notebooks are kept separately. Two deliberate deviations: a
-derivative-sign bug in a helper of the original notebooks (unused by
-any published result) is fixed, and all error metrics are stated and
-implemented explicitly (`metrics.py`).
+The library reproduces the computations of K. Terada's batchelor
+thesis work; the original research notebooks are kept separately. 
 
 ## License
 
