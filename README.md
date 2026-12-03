@@ -1,7 +1,4 @@
-# enhanced-nagata-patch
-
-Enhanced Nagata patches and their application to simulation of surface
-machining — reference implementation.
+# Enhanced Nagata Patches
 
 Reference implementation accompanying:
 
