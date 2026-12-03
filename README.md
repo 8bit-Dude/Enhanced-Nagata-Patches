@@ -103,11 +103,6 @@ nagatapatch/
                 and accounting verification
 ```
 
-## Notes on fidelity
-
-The library reproduces the computations of K. Terada's batchelor
-thesis work; the original research notebooks are kept separately. 
-
 ## License
 
 MIT — see [LICENSE](LICENSE).
